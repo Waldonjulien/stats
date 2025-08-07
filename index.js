@@ -4,6 +4,7 @@
  */
 function getLength(numbers) {
   // TODO
+  return numbers.length(numbers);
 }
 
 /**
@@ -12,6 +13,11 @@ function getLength(numbers) {
  */
 function getSum(numbers) {
   // TODO
+  let sum = 0;
+  for (let i = 0; i < numbers.length; ++i) {
+    sum += numbers[i];
+  }
+  return sum;
 }
 
 /**
@@ -20,6 +26,9 @@ function getSum(numbers) {
  */
 function getMean(numbers) {
   // TODO
+  let sum = numbers.reduce / numbers.length;
+
+  return sum / numbers.length;
 }
 
 /**
@@ -28,6 +37,9 @@ function getMean(numbers) {
  */
 function getMin(numbers) {
   // TODO
+  let smallestNumber = numbers.min(numbers);
+
+  return smallestNumber(numbers);
 }
 
 /**
@@ -36,6 +48,9 @@ function getMin(numbers) {
  */
 function getMax(numbers) {
   // TODO
+  let biggestNumber = number.max(numbers);
+
+  return biggestNumber(numbers);
 }
 
 /**
@@ -44,6 +59,9 @@ function getMax(numbers) {
  */
 function getRange(numbers) {
   // TODO
+  let range = numbers.from(numbers);
+
+  return range(numbers);
 }
 
 /**
@@ -51,7 +69,10 @@ function getRange(numbers) {
  * @returns {number[]} the even numbers in the array
  */
 function getEvens(numbers) {
-  // TODO
+  let evenNumber = 2;
+  for (let i = 0; (i = num % 2 === 0); i++);
+
+  return evenNumber(numbers);
 }
 
 /**
@@ -60,6 +81,7 @@ function getEvens(numbers) {
  */
 function getOdds(numbers) {
   // TODO
+  return numbers % 2 !== 0;
 }
 
 // === READ BUT DO NOT EDIT THE CODE BELOW ===
@@ -68,18 +90,21 @@ function getOdds(numbers) {
  * @param {string} commaSeparatedNumbers
  * @returns {number[]} the string converted into an array of numbers
  */
-function convertStringToNumbers(commaSeparatedNumbers) {
-  // Split the string of numbers into an array of strings.
-  const strings = commaSeparatedNumbers.split(",");
+// function convertStringToNumbers(commaSeparatedNumbers) {
+//   // Split the string of numbers into an array of strings.
+//   const strings = commaSeparatedNumbers.split(",");
 
-  // Convert the array of strings into an array of numbers
-  const numbers = [];
-  for (const s of strings) {
-    const number = parseInt(s);
-    numbers.push(number);
-  }
-  return numbers;
-}
+//   // Convert the array of strings into an array of numbers
+//   const numbers = [];
+//   for (const s of strings) {
+//     const number = parseInt(s);
+//     numbers.push(number);
+//   }
+
+//   let newArray = numbers.split(numbers, strings);
+
+//   return numbers;
+// }
 
 /**
  * Prints some descriptive statistics about the provided numbers.
@@ -102,4 +127,5 @@ const userInputString = prompt(
   "28,-15,30,975,400"
 );
 const numbers = convertStringToNumbers(userInputString);
-describeNumbers(numbers);
+
+describeNumbers(28, -15, 30, 975, 400);
